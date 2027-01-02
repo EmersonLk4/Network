@@ -1,0 +1,12 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp on tailscale0       ALLOW IN    Anywhere                   # SSH via Tailscale
+22/tcp                     LIMIT IN    Anywhere                   # SSH na rede local (recurso)
+22/tcp (v6) on tailscale0  ALLOW IN    Anywhere (v6)              # SSH via Tailscale
+22/tcp (v6)                LIMIT IN    Anywhere (v6)              # SSH na rede local (recurso)
+

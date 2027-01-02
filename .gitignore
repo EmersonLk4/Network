@@ -1,0 +1,9 @@
+# Segredos: nunca no repositório
+id_*
+*.key
+*.pem
+.env*
+secrets/
+# Capturas de rede (contêm tráfego real): só versões sanitizadas
+*.pcap
+*.pcapng
