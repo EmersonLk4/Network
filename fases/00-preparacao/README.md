@@ -1,6 +1,6 @@
 # Fase 00 — Preparação do laboratório
 
-> **Estado:** Por iniciar  
+> **Estado:** Concluída (02/01/2027)  
 > **Servidor:** `svr` · Ubuntu Server 26.04.1 LTS · `emersonlk@10.208.21.32`  
 > **Cliente:** PC Windows (`10.208.21.70`), na mesma rede Wi-Fi  
 > **Ciclo:** Understand → Build → Test → Break → Troubleshoot → Document
@@ -309,4 +309,4 @@ Esperado em `ss -tulpn`: só o SSH (`:22`) a escutar para fora, além dos servi�
 - [ ] `fase-00-estado-inicial.txt` guardado
 - [ ] Tabela de resultados preenchida
 
-**Próxima fase:** [Fase 01 — Fundamentos de Linux](fase-01-fundamentos-linux.md). Inclui o utilizador de serviço `nexcarry` e o timer systemd de backup diário.
+**Próxima fase:** [Fase 01 — Fundamentos de Linux](../01-fundamentos-linux/README.md). Inclui o utilizador de serviço `nexcarry` e o timer systemd de backup diário.
